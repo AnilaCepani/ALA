@@ -1,0 +1,2 @@
+ufal.udpipe==1.3.1.1 --hash=sha256:b37dbff4f8ce834b480cc16508f837472f13e8f4739270546ee73e22e1d3bbab
+XlsxWriter==3.3.5 --hash=sha256:655bd84020f3edbff5b5b6bd188d0b9865064c999aafccdae63e44d3f9dadf7e
