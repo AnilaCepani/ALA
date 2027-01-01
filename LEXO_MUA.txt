@@ -1,0 +1,42 @@
+ALA – Albanian Linguistic Annotator
+Anila Çepani · Universiteti i Tiranës · v0.4 beta
+Ndërfaqja lokale për provë private
+
+Nisja në Windows x64
+
+1. Shpaketoni dosjen ALA në një dosje ku mund të ruani skedarë, për shembull te Documents. Mos e hapni programin brenda ZIP-it.
+2. Nëse nuk keni Python 3.12 për Windows x64, instalojeni nga https://www.python.org/downloads/windows/ me Python Launcher ose Add Python to PATH.
+3. Hapni HAP_ALA.bat me dy klikime. Në nisjen e parë nevojitet internet për dy paketa Python. Instalimi bëhet te %LOCALAPPDATA%\ALA\gui04-py312. Për ndërfaqen nuk kërkohet udpipe.exe veçmas.
+4. Lëreni hapur dritaren e nisjes. Nëse shfletuesi nuk hapet, kopjoni në të adresën e plotë që fillon me http://127.0.0.1. Mos hapni drejtpërdrejt ala_local.html.
+5. Klikoni «Provo një shembull» dhe «Anoto tekstin». Te Studentët lexojnë librin. duhet të shihni lemën libër, rasën kallëzore dhe lidhjen obj për librin.
+
+Anotimi
+
+• Shkruani ose ngjitni tekstin. Për disa dokumente zgjidhni «Skedarë ose dosje» dhe përzgjidhni skedarët ose të gjithë dosjen. Përdorni TXT në UTF-8, deri në 32 MiB për skedar. Për dokumentet Word ruani një kopje TXT me kodim UTF-8. Një dosje përfshin edhe nëndosjet e saj.
+• Zgjidhni formatet dhe nisni anotimin. Për korpuse të mëdha mund të çaktivizoni tabelën e plotë me «Excel vetëm me frekuencat». Nëse një skedar nuk hapet, kontrolloni mesazhin përkatës. Anotimi vazhdon me dokumentet e tjera.
+• Pamja e parë paraqet deri në 100 fjalë sintaksore, përfshirë shenjat e pikësimit, nga dokumenti i parë i përpunuar. Klikoni «Hap dosjen» ose «Shkarko ZIP». Butoni «Ndalo pas skedarit» përfundon skedarin në punë dhe ruan rezultatet e përpunuara.
+• Kur të mbaroni, klikoni «Mbyll ALA-n». Mbyllja e skedës pa këtë buton mund ta lërë programin aktiv. Mund ta mbyllni edhe me Ctrl+C në dritaren e nisjes pas përfundimit të punës.
+
+Rezultatet
+
+Çdo punë krijon një dosje me datë dhe orë te REZULTATE_ALA pranë programit. Tekstet burimore nuk ndryshojnë. Në dosjen tuaj ruhen kopje të përpunuara të përmbajtjes. Trajtojini me të njëjtin kujdes si origjinalet.
+
+Excel/TOKENAT_001.xlsx përmban për secilën fjalë formën, lemën, klasën, tiparet, kokën sintaksore dhe lidhjen. Pas 500 000 rreshtave hapet skedar i ri. Në FREKUENCAT.xlsx gjenden fletët Lema_UPOS dhe Forma_Lema_FEATS.
+CoNLL-U ruan analizën e ALA-s. Nëndosja Baza ruan analizën para rregullave.
+Për LancsBox XML, Sketch Engine VERT dhe ALA.tsv lexoni KORPUSET.txt. Eksporti është lokal. Importi në secilën platformë kërkon provë më vete.
+Raporti.json përmbledh dokumentet e përpunuara, ndërsa Rregullat ruan ndërhyrjet sipas dokumentit. Rezultatet janë automatike dhe duhen kontrolluar përpara përdorimit si referencë shkencore.
+
+Versioni 0.4 përdor peshat ALA_v0_3.udpipe dhe profilin morph. Ndërfaqja nuk ritrajnon modelin. Skedarët përpunohen në kompjuterin tuaj. Kjo paketë për provë private nuk përmban korpuset kërkimore. Para shpërndarjes publike mbetet verifikimi i lejeve të leksikut dhe i atribuimeve.
+
+macOS dhe Linux
+
+Për Python 3.12, kur ka paketa binare të përshtatshme, hapni terminalin në dosjen ALA dhe ekzekutoni
+
+python3.12 -m venv .venv
+.venv/bin/python -m pip install --only-binary=:all: -r gui_requirements.txt
+.venv/bin/python nderfaqja.py
+
+Më pas përdorni komandën e fundit për çdo nisje. Përpunimi u provua në Linux x64 me Python 3.12. Nisja vendëse në Windows dhe macOS mbetet për t’u verifikuar.
+
+Për lematizim, shkruani tekstin ose zgjidhni një dosje me skedarë TXT në UTF-8. Klikoni «Vetëm lematizim · TXT». Ky buton shpërfill formatet e zgjedhura djathtas. Për një tekst, klikoni «Shkarko TXT». Për disa tekste, klikoni «Shkarko ZIP» dhe hapni dosjen LEMA_TXT. Çdo dokument ka një skedar me një fjali për rresht. ALA ruan pikësimin, ndan me hapësirë lemat e njësive të bashkuara dhe përdor formën e tekstit kur mungon lema.
+Klikoni «Si të citoni ALA-n» dhe «Kopjo citimin» ose shkarkoni BibTeX. Çdo ZIP rezultatesh përmban CITATION.txt, CITATION.bib dhe CITATION.cff. Në Excel hapni fletën «Citimi». Në punimin tuaj vendoseni vetë referencën në bibliografi.
