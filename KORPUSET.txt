@@ -1,0 +1,27 @@
+ALA – Albanian Linguistic Annotator • Anila Çepani • v0.4
+Korpuset personale
+
+Për provën e parë hapni HAP_ALA.bat në Windows sipas udhëzuesit të paketës. Zgjidhni «Provo një shembull», shënoni formatet që ju duhen dhe klikoni «Anoto tekstin», pastaj «Hap dosjen». Në fjalinë «Studentët lexojnë librin.» ALA jep për librin lemën libër, klasën NOUN, rasën Acc, lidhjen obj dhe lemën drejtuese lexoj.
+
+Për korpusin tuaj zgjidhni «Skedarë ose dosje». Përdorni nga një TXT UTF-8 për dokument. Nëse korpusi ekziston, nisuni nga tekstet origjinale ose nga kopje të eksportuara si tekst i pastër. Ruani korpusin e vjetër dhe krijoni një të ri për provën. Metadatat e platformës nuk transferohen automatikisht. ALA punon lokalisht. Para ngarkimit në internet kontrolloni të drejtat për tekstet dhe të dhënat personale, përfshirë titujt.
+
+LancsBox X
+1. Shënoni «LancsBox XML». Në My data zgjidhni për import vetëm skedarët e dosjes XML.
+2. Zgjidhni XML me elemente w dhe ruani anotimin ekzistues. Shmangni rianotimin automatik. Nëse kërkohet përcaktimi i fushave, hw është lema dhe pos klasa e fjalës.
+3. Provoni [hw="libër"] në kërkimin e avancuar. Kontrolloni në konkordancë nëse gjendet librin. Vetëm pas kësaj prove importoni gjithë dosjen.
+4. XML ruan një element për formë grafike. Shenjat e pikësimit jepen me c. Kur një formë përfaqëson disa fjalë sintaksore, vlerat e tyre bashkohen me + në të njëjtin atribut. Kontrolloni në versionin tuaj cilat atribute shtesë mund të kërkohen. Për analizën e përbërësve veçmas përdorni TSV ose CoNLL-U.
+
+Sketch Engine
+1. Shënoni «Sketch Engine VERT». Hapni dosjen Sketch_Engine. Përpara ngarkimit krijoni një model te My Sketch Engine → My Templates. Përdorni rendin e saktë të 26 atributeve në Kolonat.tsv. ALA_config.txt është fragment konfigurimi për atributet dhe strukturat. Ruani konfigurimin tjetër të platformës dhe shmangni dublimin e atributeve. Nëse nuk keni qasje te modelet, kërkoni konfigurimin nga administratori.
+2. Krijoni një korpus prove me modelin e ri. Ngarkoni vetëm ALA.vert si skedar vertikal të anotuar UTF-8, pa rietiketim. Mos ngarkoni arkivin e programit ose dokumentet e konfigurimit si tekste. Çdo doc shënon një dokument, p mbështjell dokumentin, s një fjali dhe g mungesën e hapësirës ndërmjet njësive brenda fjalisë.
+3. Te Concordance zgjidhni CQL dhe provoni [deprel="obj" & headlemma="lexoj"]. Në shembull duhet të gjendet librin. Për kërkime të tjera shihni Kerkime_CQL.txt. Këto kërkime nuk varen nga Word Sketch.
+4. Word Sketch është opsional dhe eksperimental. ALA_wordsketch.wsg kërkon konfigurim dhe kompilim më vete në platformë. Përmban tetë çifte marrëdhëniesh. Secili rregull kontrollon rendin e dy fjalëve në të dy drejtimet brenda fjalisë, me deri në 20 njësi ndërmjet tyre, dhe barazon udid të drejtuesit me head të fjalës së varur. Filtrat e klasave dhe kufiri i largësisë përjashtojnë disa lidhje. Për kërkime pa këtë kufi përdorni headlemma dhe deprel. Një kundrinor dhe trajta e shkurtër që e rimerr mund të numërohen si dy lidhje.
+
+Leximi i të dhënave
+VERT dhe TSV kanë nga një rresht për fjalë sintaksore, përfshirë pikësimin. surface dhe span ruajnë formën grafike dhe numrin ose intervalin e saj. Mos e numëroni dy herë të njëjtin interval brenda fjalisë kur numëroni format grafike. udid rinis në çdo fjali. head=0 shënon rrënjën. Shenja _ tregon vlerë të paplotësuar. tag është UPOS. lempos bashkon lemën me një kod lokal të klasës, p.sh. libër-n, lexoj-v. feats ruan vargun e tipareve. Në VERT shenjat &, < dhe > kodohen si entitete XML.
+ALA.tsv ka 31 kolona me tituj. Importojeni me UTF-8, ndarës tabulacioni dhe thonjëza dyshe për kufizimin e fushave. Në programe tabelore caktoni tipin tekst për kolonat burimore. Për të gjetur drejtuesin bashkoni docid dhe sentence me head → udid. Për ruajtjen afatgjatë mbani edhe CoNLL-U.
+
+U kontrolluan skedarët e prodhuar lokalisht. Importi dhe kërkimet në të dy programet, si edhe kompilimi i gramatikës, mbeten për t’u provuar në platformat përkatëse.
+https://lancsbox.lancs.ac.uk/data/materials/Manual_EN.pdf
+https://support.sketchengine.eu/help/en-us/5-tags-lemmas-taggers-vertical-file/4-how-to-annotate-a-vertical-file
+https://www.sketchengine.eu/documentation/writing-sketch-grammar/
