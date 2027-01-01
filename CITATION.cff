@@ -8,6 +8,7 @@ authors:
     affiliation: "University of Tirana, Albania"
     orcid: "https://orcid.org/0000-0002-8400-8987"
 version: "0.4"
+date-released: 2027-01-01
 doi: "10.5281/zenodo.25868519"
 repository-code: "https://github.com/AnilaCepani/ALA"
 abstract: "Source distribution of an Albanian lemmatizer, part-of-speech tagger and dependency parser combining a custom-trained UDPipe model and a conservative lexical and morphological postprocessor, with CoNLL-U, XML, Excel, TSV and vertical corpus exports. Experimental beta."
