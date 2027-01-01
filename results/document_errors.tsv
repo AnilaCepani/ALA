@@ -1,0 +1,13 @@
+genre	model	unaligned	Lemmas	UPOS	UFeats	UAS	label_only	LAS
+Overall	base	153	698	659	1899	1753	666	2419
+Overall	hybrid	153	609	659	1857	1753	666	2419
+Journalistic	base	11	170	151	439	368	118	486
+Journalistic	hybrid	11	146	151	431	368	118	486
+Legal	base	9	95	92	284	273	106	379
+Legal	hybrid	9	90	92	280	273	106	379
+Literary	base	78	161	167	374	370	149	519
+Literary	hybrid	78	131	167	361	370	149	519
+Political	base	23	122	128	404	366	178	544
+Political	hybrid	23	109	128	389	366	178	544
+Scientific	base	32	150	121	398	376	115	491
+Scientific	hybrid	32	133	121	396	376	115	491
