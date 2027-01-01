@@ -1,0 +1,7 @@
+*.udpipe
+RREGULLAT/
+*.conllu
+REZULTATE*/
+TEKSTE_PER_ANOTIM/
+.venv/
+__pycache__/
