@@ -1,0 +1,40 @@
+*DUAL
+=kryefjala/folja_e_kryefjales
+	(1:[tag="VERB"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="nsubj"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="nsubj"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=kryefjala_pesore/folja_pesore
+	(1:[tag="VERB"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="nsubj:pass"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="nsubj:pass"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=kundrinori_i_drejte/folja_e_kundrinorit
+	(1:[tag="VERB"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="obj"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="obj"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=kundrinori_i_zhdrejte/folja_me_dhanore
+	(1:[tag="VERB"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="iobj"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="iobj"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=plotesi_obl/folja_me_obl
+	(1:[tag="VERB"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="obl(:.*)?"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="obl(:.*)?"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=mbiemri/emri_i_percaktuar
+	(1:[tag="NOUN|PROPN"] []{0,20} 2:[tag="ADJ" & deprel="amod"] within <s/>) & 1.udid = 2.head
+	(2:[tag="ADJ" & deprel="amod"] []{0,20} 1:[tag="NOUN|PROPN"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=percaktori_emeror/emri_drejtues
+	(1:[tag="NOUN|PROPN"] []{0,20} 2:[tag="NOUN|PROPN|PRON" & deprel="nmod(:.*)?"] within <s/>) & 1.udid = 2.head
+	(2:[tag="NOUN|PROPN|PRON" & deprel="nmod(:.*)?"] []{0,20} 1:[tag="NOUN|PROPN"] within <s/>) & 1.udid = 2.head
+
+*DUAL
+=ndajfolja/folja_me_ndajfolje
+	(1:[tag="VERB"] []{0,20} 2:[tag="ADV" & deprel="advmod"] within <s/>) & 1.udid = 2.head
+	(2:[tag="ADV" & deprel="advmod"] []{0,20} 1:[tag="VERB"] within <s/>) & 1.udid = 2.head
+
