@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use ALA, please cite Anila Çepani and the specific version."
+title: "ALA – Albanian Linguistic Annotator"
+type: software
+authors:
+  - family-names: "Çepani"
+    given-names: "Anila"
+    affiliation: "University of Tirana, Albania"
+    orcid: "https://orcid.org/0000-0002-8400-8987"
+version: "0.4"
+abstract: "Standalone Albanian linguistic annotation software combining a custom-trained UDPipe model and a conservative lexical and morphological postprocessor, with CoNLL-U, XML, Excel, TSV and vertical corpus exports. Experimental beta."
+keywords:
+  - Albanian
+  - natural language processing
+  - morphology
+  - dependency parsing
+  - corpus linguistics
