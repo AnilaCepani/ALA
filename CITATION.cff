@@ -8,9 +8,16 @@ authors:
     affiliation: "University of Tirana, Albania"
     orcid: "https://orcid.org/0000-0002-8400-8987"
 version: "0.4"
-abstract: "Standalone Albanian linguistic annotation software combining a custom-trained UDPipe model and a conservative lexical and morphological postprocessor, with CoNLL-U, XML, Excel, TSV and vertical corpus exports. Experimental beta."
+doi: "10.5281/zenodo.25868519"
+repository-code: "https://github.com/AnilaCepani/ALA"
+abstract: "Source distribution of an Albanian lemmatizer, part-of-speech tagger and dependency parser combining a custom-trained UDPipe model and a conservative lexical and morphological postprocessor, with CoNLL-U, XML, Excel, TSV and vertical corpus exports. Experimental beta."
 keywords:
   - Albanian
+  - Albanian lemmatizer
+  - lemmatization
+  - shqip
+  - part-of-speech tagging
+  - Universal Dependencies
   - natural language processing
   - morphology
   - dependency parsing
