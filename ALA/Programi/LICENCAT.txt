@@ -1,0 +1,12 @@
+ALA v0.3-base · Portable Windows x64 package
+Original code: MIT, see LICENSE. Model: see MODEL_LICENSE.md.
+The runtime in this package includes the following binaries and their license files.
+CPython 3.12.10 (embedded distribution), Python Software Foundation. Python/LICENSE.txt
+https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip
+Local change: python312._pth adds the parent directory containing ALA modules.
+ufal.udpipe 1.3.1.1, unmodified bindings and libraries, MPL 2.0.
+Python/ufal.udpipe-1.3.1.1.dist-info/LICENSE
+Source distribution: https://pypi.org/project/ufal.udpipe/1.3.1.1/#files
+XlsxWriter 3.3.5, unmodified. Python/xlsxwriter-3.3.5.dist-info/licenses/LICENSE.txt
+https://pypi.org/project/xlsxwriter/3.3.5/
+The separate-install instructions refer to the source package only.

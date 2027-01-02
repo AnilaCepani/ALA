@@ -1,0 +1,50 @@
+{
+  "dev_sha256": "aa58d5a2d28eb56641811c2927765191617c39250e22817ad7d6c45602407cf4",
+  "models": {
+    "ALA_v0_2.udpipe": "8283140105036a10cc1e68167077641e2fa022683d4298592b73fc2881aec6a1",
+    "ALA_v0_3.udpipe": "9c545266568ae519835142d9e85e27861a2f7ab5720301a8dcf78aae7ab1d063"
+  },
+  "test_and_benchmark_not_in_package": true,
+  "training_manifest": {
+    "projekt": "ALA – Albanian Linguistic Annotator by Anila Çepani",
+    "version": "v0.3 eksperimental",
+    "ndarjet": {
+      "ALA-train.conllu": {
+        "fjali": 1519,
+        "fjale_ud": 30631,
+        "sha256": "30a3727a06270868c2f4b4997ff709996c501f437495cfa5d59983b15644defd"
+      },
+      "ALA-dev.conllu": {
+        "fjali": 157,
+        "fjale_ud": 2687,
+        "sha256": "aa58d5a2d28eb56641811c2927765191617c39250e22817ad7d6c45602407cf4"
+      },
+      "ALA-test.conllu": {
+        "fjali": 157,
+        "fjale_ud": 2705,
+        "sha256": "fb20541cd6bb4478be6b9e8fb3a148a2a0c83c1cff25d5327163eaae89237f57"
+      },
+      "ALA-shtese-267.conllu": {
+        "fjali": 267,
+        "fjale_ud": 8808,
+        "sha256": "0b0e30ed8a92a22594c054f334ff4df913e7a7b78b04598a7352e9ae2215b1a9"
+      },
+      "ALA-train-baze.conllu": {
+        "fjali": 1252,
+        "fjale_ud": 21823,
+        "sha256": "315392b5f582acb81f6a8f62e994734f9cbeda94239d37e2a75d64c8512f47cb"
+      }
+    },
+    "pezull": {
+      "fjali": 32,
+      "fjale_ud": 1182
+    },
+    "benchmark_sha256": {
+      "benchmark_ALA_210": "2557b5b85eff82e45afcb5201ae0c43bd8ad475355465b66f544b26cbf262d50",
+      "benchmark_ALA_50_rishikuar": "3c47b4ef03866126647ed713aa791f577b296e828e6bfaa241dafc4de6ae7fb7"
+    },
+    "model_baze_sha256": "8283140105036a10cc1e68167077641e2fa022683d4298592b73fc2881aec6a1",
+    "udpipe_version": "1.3.1"
+  },
+  "legacy_package_sha256": "e533055aa2880c708fa33db0b7cc13c079feebb53e69a5e8991c0dc69dfd14dd"
+}

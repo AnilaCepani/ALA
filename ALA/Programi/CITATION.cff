@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Identify ALA Base v0.3 in the methods and cite the related source distribution."
+title: "ALA – Albanian Linguistic Annotator, base model"
+version: "0.3"
+type: software
+authors:
+  - family-names: "Çepani"
+    given-names: "Anila"
+    orcid: "https://orcid.org/0000-0002-8400-8987"
+repository-code: "https://github.com/AnilaCepani/ALA"

@@ -1,0 +1,26 @@
+Kopjoni vetëm shprehjen në kllapa në kërkimin CQL pas konfigurimit të atributeve.
+
+Emrat e përgjithshëm
+[tag="NOUN"]
+Trajtat e foljes jam, p.sh. është dhe janë
+[lemma="jam"]
+Emrat e përgjithshëm në kallëzore të shënuar si kundrinorë të drejtë
+[tag="NOUN" & case="Acc" & deprel="obj"]
+
+Të gjitha trajtat e lemës libër
+[lemma="libër"]
+
+Emrat e përgjithshëm në kallëzore
+[tag="NOUN" & case="Acc"]
+
+Kundrinorët e drejtë të foljes lexoj, përfshirë trajtat e shkurtra
+[deprel="obj" & headlemma="lexoj" & headtag="VERB"]
+
+Vetëm emrat e përgjithshëm si kundrinorë të foljes lexoj
+[tag="NOUN" & deprel="obj" & headlemma="lexoj"]
+
+Foljet në shumës
+[tag="VERB" & number="Plur"]
+
+Modalja mund
+[lemma="mund" & tag="AUX"]

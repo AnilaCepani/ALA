@@ -1,8 +1,0 @@
-{
-  "model": "ALA_v0_3.udpipe",
-  "profile": "morph",
-  "status": "DEV_SELECTION_COMPLETE_EXPERIMENTAL",
-  "dev_sha256": "aa58d5a2d28eb56641811c2927765191617c39250e22817ad7d6c45602407cf4",
-  "rules_sha256": "e21939b00642b66d23dd0b4d584a5fc34b64284f26cde24a4493166fe6f53378",
-  "lexicon_sha256": "ceb3e44f21f98bdb2b54d12cbd163408889bbc00e7684fdd92362bbfe88b05b0"
-}
